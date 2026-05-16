@@ -1,0 +1,41 @@
+# MetaTrader compiled binaries
+*.ex4
+*.ex5
+
+# MetaEditor temp / log files
+*.log
+*.bak
+*.swp
+*.tmp
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Python (used in tests/)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Local dev artifacts
+runs/
+logs/
+*.csv.local
+backtest_reports/
+
+# Secrets / credentials (just in case)
+.env
+.env.local
+*.key
+*.pem
